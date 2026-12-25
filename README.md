@@ -144,7 +144,7 @@ A responsive marketing website focused on business promotion and lead generation
 
 <div align="center">
 
-<a href="https://pooveshj4-dci.github.io/#projects">
+<a href="[https://pooveshj4-dci.github.io/#projects">
 <img src="https://img.shields.io/badge/Explore-All%20Projects-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
