@@ -1,33 +1,33 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # 👋 Hi, I'm Poovesh J
 
-### Python Developer | Software Developer | Web Developer
+### Software Developer | Python Developer | Full Stack Web Developer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Python+Developer;Full+Stack+Web+Developer;Flask+%7C+MySQL+Developer;HTML+%7C+CSS+%7C+JavaScript;Building+Real+World+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Python+Developer;Full+Stack+Web+Developer;Flask+%7C+MySQL+Developer;HTML+%7C+CSS+%7C+JavaScript;Building+Real+World+Applications)" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Developer;Python+Developer;Full+Stack+Web+Developer;Flask+%7C+MySQL+%7C+JavaScript;Building+Real-World+Applications" alt="Typing SVG"/>
 
-\<p>
-\<img src="[https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Flask-Backend-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-Backend-000000?style=for-the-badge\&logo=flask\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Web-Developer-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Web-Developer-2ea44f?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/React-Learning-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-Learning-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Developer"/>
+  <img src="https://img.shields.io/badge/Flask-Backend-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask Backend"/>
+  <img src="https://img.shields.io/badge/Full_Stack-Web_Developer-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Full Stack Web Developer"/>
+  <img src="https://img.shields.io/badge/React-Learning-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Learning"/>
+</p>
 
-\<p>
-\<a href="[https://github.com/pooveshj4-dci](https://github.com/pooveshj4-dci)">
-\<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://pooveshj4-dci.github.io/my-portfolio/](https://pooveshj4-dci.github.io/my-portfolio/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:poovesh890\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\</p>
+<p>
+  <a href="https://github.com/pooveshj4-dci">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+  </a>
+  <a href="https://pooveshj4-dci.github.io/my-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="mailto:poovesh890@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 📍 Dindigul, Tamil Nadu, India
 
-\</div>
+</div>
 
 ---
 
@@ -50,84 +50,143 @@ I enjoy developing practical applications that solve real-world business and hea
 
 ---
 
-## 🛠️ Technical Skills
+## 📌 Project Summary
 
-\<div align="center">
-
-### Programming Languages
-
-\<img src="[https://skillicons.dev/icons?i=python,js](https://skillicons.dev/icons?i=python,js)"/>
-
-### Frontend Development
-
-\<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)"/>
-
-### Backend Development
-
-\<img src="[https://skillicons.dev/icons?i=flask](https://skillicons.dev/icons?i=flask)"/>
-
-### Database
-
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
-
-### Tools & Technologies
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)"/>
-
-\</div>
+| Metric | Count |
+| --- | :---: |
+| Main Portfolio Projects | **3** |
+| Project Entries Mentioned | **13** |
+| Business Development Apps | **2** |
+| College Projects Mentioned | **2** |
 
 ---
 
 ## 🌟 Featured Projects
 
-### 📦 1. SmartStock – Inventory Management System
+### 📦 1. SmartStock – Smart Inventory Management System
+**Status:** ✅ Developed
 
 A web-based inventory management application designed to simplify product, supplier, customer, and stock management.
 
 **Key Features**
+- Product & stock management
+- Supplier and customer management
+- Sales and order tracking
+- Reports and dashboard analytics
+- Low-stock monitoring
+- Stock history tracking
 
-- Product and category management.
-- Supplier and customer management.
-- Stock updates and inventory tracking.
-- Purchase and sales management.
-- Order management.
-- Low-stock monitoring.
-- Sales reports and dashboard analytics.
-- Stock history tracking.
+**Technology Stack:** `HTML` `CSS` `JavaScript` `Python` `Flask` `MySQL` `Chart.js`
 
-**Technology Stack:** Python, Flask, MySQL, HTML, CSS, JavaScript, Chart.js.
-
-🔗 **GitHub Repository:** [Smart Inventory](https://github.com/pooveshj4-dci/Smart-Inventory)
+🔗 **Repository:** [Smart-Inventory](https://github.com/pooveshj4-dci/Smart-Inventory)
 
 ---
 
 ### 🩸 2. Smart Blood Network – Blood Donor Management System
+**Status:** 🚧 In Progress
 
-A healthcare-oriented web application designed to connect blood donors with people requiring blood during emergencies.
+A healthcare-oriented web application designed to connect blood donors with people requiring blood during emergencies and manage donation camps.
 
 **Key Features**
+- Donor registration and management
+- Blood donor search
+- Blood group management
+- Blood requests and emergency tracking
+- Donation camp management
+- Dashboard for managing donor information
 
-- Donor registration and management.
-- Blood group-based donor search.
-- Donor availability management.
-- Blood request management.
-- Emergency blood requirement tracking.
-- Dashboard for managing donor information.
+**Technology Stack:** `Python` `Flask` `MySQL` `HTML` `CSS` `JavaScript`
 
-**Technology Stack:** Python, Flask, MySQL, HTML, CSS, JavaScript.
+🔗 **Repository:** [Blood-Network](https://github.com/pooveshj4-dci/Blood-Network)
 
-🔗 **GitHub Repository:** [Blood Network](https://github.com/pooveshj4-dci/Blood-Network)
+> 🚧 Project development and feature improvements are ongoing.
 
-\<text>🚧 Project development and feature improvements are ongoing.\</text>
+---
+
+### 🌐 3. Personal Portfolio Website
+**Status:** 🔄 Developed / Updating
+
+My personal portfolio website showcasing my skills, projects, education, and professional experience.
+
+**Key Features**
+- Personal profile
+- Skills and experience
+- Project showcase
+- GitHub integration
+- Contact information
+
+**Technology Stack:** `HTML` `CSS` `JavaScript` `GitHub Pages`
+
+🔗 **Repository:** [my-portfolio](https://github.com/pooveshj4-dci/my-portfolio) | 🌍 **Live Site:** [pooveshj4-dci.github.io/my-portfolio](https://pooveshj4-dci.github.io/my-portfolio/)
+
+---
+
+### 👥 4. Smart Employee Management System
+**Status:** 🛠️ Built with Flask / Previously Planned
+
+A web-based HR and employee management application to simplify employee records, attendance, leave, and payroll operations.
+
+**Key Features**
+- Employee registration & management
+- Department management
+- Attendance tracking
+- Leave application & approval
+- Salary and payroll management
+- Admin dashboard & reports
+
+**Technology Stack:** `Python` `Flask` `MySQL` `HTML` `CSS` *(previously planned with Node.js, MySQL)*
+
+🔗 **Repository:** [EmployeeManagementSystem](https://github.com/pooveshj4-dci/EmployeeManagementSystem)
+
+---
+
+## 📂 Other Projects & Categories
+
+Additional project categories mentioned across my learning and development work:
+
+- Business Development Application – 1
+- Business Development Application – 2
+- Login Page Design Projects
+- Student Management System
+- Mini Web Development Projects
+- Freelancing Projects
+- College Project – 1
+- College Project – 2
+- Blood Donation Application *(earlier project)*
+
+> **Note:** Full project names and detailed documentation for some of these entries are not yet finalized, so they are listed here as planned/earlier project categories rather than confirmed completed portfolio releases.
+
+---
+
+## 🛠️ Technical Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,flask,mysql,nodejs,react,git,github,vscode" alt="Technical Skills Icons"/>
+
+</div>
+
+<br/>
+
+| Technology | Usage |
+| --- | --- |
+| **HTML5** | Web structure |
+| **CSS3** | UI design |
+| **JavaScript** | Frontend functionality |
+| **Python** | Backend development |
+| **Flask** | Web framework |
+| **MySQL** | Database |
+| **Node.js** | Backend basics |
+| **Chart.js** | Dashboard charts |
+| **Git & GitHub** | Version control |
+| **VS Code** | Development |
 
 ---
 
 ## 💼 Professional Experience
 
 ### DCI Technology Pvt. Ltd.
-
 **IT Operations | Document Management & Publishing Support**
-
 **2024 – Present**
 
 - Managed client documents and digital publishing workflows.
@@ -143,44 +202,42 @@ A healthcare-oriented web application designed to connect blood donors with peop
 ## 🎓 Education
 
 ### Bachelor of Commerce – Computer Applications (B.Com CA)
+**Madurai Kamaraj University** | Completed: 2025
 
-**Madurai Kamaraj University**
-
-Completed: 2025
-
-- Commerce and computer application fundamentals.
-- Business and accounting concepts.
-- Computer programming fundamentals.
-- Software and database application knowledge.
+- Commerce and computer application fundamentals
+- Business and accounting concepts
+- Computer programming fundamentals
+- Software and database application knowledge
 
 ---
 
 ## 📚 Currently Learning
 
-| Technology   | Learning Focus                               |
-| ------------ | -------------------------------------------- |
-| Python       | OOP, Functions, File Handling                |
-| Flask        | Backend Development, Routing, Authentication |
-| MySQL        | CRUD, Joins, Database Design                 |
-| HTML5        | Semantic Web Development                     |
-| CSS3         | Responsive Web Design                        |
-| JavaScript   | DOM and Interactive Applications             |
-| React.js     | Components and UI Development                |
-| Git & GitHub | Version Control and Collaboration            |
+| Technology | Learning Focus |
+| --- | --- |
+| Python | OOP, Functions, File Handling |
+| Flask | Backend Development, Routing, Authentication |
+| MySQL | CRUD, Joins, Database Design |
+| HTML5 | Semantic Web Development |
+| CSS3 | Responsive Web Design |
+| JavaScript | DOM and Interactive Applications |
+| React.js | Components and UI Development |
+| Git & GitHub | Version Control and Collaboration |
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=pooveshj4-dci&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=pooveshj4-dci\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pooveshj4-dci&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pooveshj4-dci&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pooveshj4-dci&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pooveshj4-dci\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
+<br/>
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=pooveshj4-dci&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=pooveshj4-dci\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=pooveshj4-dci&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
-\</div>
+</div>
 
 ---
 
@@ -198,19 +255,19 @@ Completed: 2025
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/pooveshj4-dci](https://github.com/pooveshj4-dci)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+<a href="https://github.com/pooveshj4-dci">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub Follow"/>
+</a>
+<a href="https://pooveshj4-dci.github.io/my-portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="mailto:poovesh890@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-\<a href="[https://pooveshj4-dci.github.io/my-portfolio/](https://pooveshj4-dci.github.io/my-portfolio/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge\&logo=googlechrome)"/>
-\</a>
-
-\<a href="mailto\:poovesh890\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)"/> \</a>
-
-\<br/>\<br/>
+<br/><br/>
 
 ### ✨ Learn. Build. Innovate. Grow. ✨
 
@@ -218,4 +275,4 @@ Completed: 2025
 
 ⭐ Feel free to explore my repositories and projects.
 
-\</div>
+</div>
